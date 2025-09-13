@@ -1,0 +1,201 @@
+﻿Student ID,Name,Age,Gender,College Name,Year of Study,Internship Status
+KOHR001,Ishaan Chatterjee,21,Male,NSHM Business School,1,Completed
+KOHR002,Aarav Sharma,23,Female,IIM Kolkata,1,In Progress
+KOHR003,Aarav Sharma,27,Male,IIM Kolkata,2,In Progress
+KOHR004,Vihaan Nair,23,Female,Xavier Business School,2,Completed
+KOHR005,Krishna Bose,22,Female,NSHM Business School,2,Completed
+KOHR006,Aarav Patel,24,Male,IIM Kolkata,1,Completed
+KOHR007,Arjun Mehta,21,Male,NSHM Business School,1,In Progress
+KOHR008,Ayaan Patel,22,Female,Xavier Business School,2,Completed
+KOHR009,Vivaan Chatterjee,24,Male,Xavier Business School,2,Not Started
+KOHR010,Reyansh Nair,28,Female,Xavier Business School,1,In Progress
+KOHR011,Ishaan Kapoor,22,Male,NSHM Business School,1,Not Started
+KOHR012,Krishna Patel,26,Female,Xavier Business School,2,Completed
+KOHR013,Krishna Bose,22,Female,NSHM Business School,2,In Progress
+KOHR014,Aarav Bose,22,Female,NSHM Business School,2,Not Started
+KOHR015,Reyansh Singh,23,Male,IIM Kolkata,2,In Progress
+KOHR016,Vivaan Reddy,23,Female,Globsyn Business School,1,Completed
+KOHR017,Arjun Nair,25,Male,Xavier Business School,1,In Progress
+KOHR018,Vihaan Patel,23,Female,Xavier Business School,2,Completed
+KOHR019,Sai Verma,26,Male,NSHM Business School,1,Completed
+KOHR020,Vihaan Verma,26,Male,Xavier Business School,2,In Progress
+KOHR021,Aarav Nair,26,Female,NSHM Business School,1,Completed
+KOHR022,Ishaan Chatterjee,28,Male,Globsyn Business School,1,Not Started
+KOHR023,Vivaan Nair,28,Female,Globsyn Business School,1,In Progress
+KOHR024,Ayaan Nair,21,Female,NSHM Business School,2,In Progress
+KOHR025,Vivaan Bose,22,Male,Globsyn Business School,2,In Progress
+KOHR026,Vivaan Bose,26,Male,NSHM Business School,2,In Progress
+KOHR027,Vivaan Verma,27,Female,Xavier Business School,1,In Progress
+KOHR028,Krishna Chatterjee,27,Female,IIM Kolkata,1,Not Started
+KOHR029,Aarav Mehta,22,Male,Xavier Business School,1,Not Started
+KOHR030,Sai Mehta,21,Female,Globsyn Business School,1,Not Started
+KOHR031,Ayaan Bose,26,Female,NSHM Business School,1,Completed
+KOHR032,Arjun Nair,24,Female,IIM Kolkata,1,Not Started
+KOHR033,Krishna Mehta,21,Male,IIM Kolkata,1,In Progress
+KOHR034,Reyansh Bose,24,Male,Globsyn Business School,2,Not Started
+KOHR035,Ayaan Singh,25,Male,NSHM Business School,2,Completed
+KOHR036,Vihaan Verma,26,Male,NSHM Business School,2,Not Started
+KOHR037,Ishaan Singh,23,Male,NSHM Business School,1,Not Started
+KOHR038,Ayaan Verma,22,Female,IIM Kolkata,1,Completed
+KOHR039,Krishna Mehta,23,Male,Globsyn Business School,1,In Progress
+KOHR040,Krishna Sharma,23,Male,Xavier Business School,1,Not Started
+KOHR041,Vihaan Nair,28,Female,IIM Kolkata,2,Not Started
+KOHR042,Ayaan Kapoor,22,Female,Globsyn Business School,1,In Progress
+KOHR043,Vihaan Reddy,27,Female,NSHM Business School,2,Not Started
+KOHR044,Reyansh Verma,28,Female,Globsyn Business School,1,Not Started
+KOHR045,Vivaan Verma,28,Female,Xavier Business School,1,Not Started
+KOHR046,Ayaan Chatterjee,28,Female,Globsyn Business School,1,Completed
+KOHR047,Aditya Chatterjee,24,Female,IIM Kolkata,2,In Progress
+KOHR048,Sai Bose,27,Female,Xavier Business School,1,Not Started
+KOHR049,Ayaan Reddy,22,Male,NSHM Business School,2,Completed
+KOHR050,Ayaan Verma,28,Female,NSHM Business School,1,In Progress
+KOHR051,Ishaan Patel,24,Male,Xavier Business School,2,Completed
+KOHR052,Krishna Bose,21,Female,NSHM Business School,1,Not Started
+KOHR053,Vivaan Bose,21,Male,Globsyn Business School,2,In Progress
+KOHR054,Krishna Mehta,21,Male,Xavier Business School,2,In Progress
+KOHR055,Aarav Kapoor,27,Male,NSHM Business School,2,In Progress
+KOHR056,Sai Reddy,25,Male,IIM Kolkata,1,In Progress
+KOHR057,Krishna Reddy,24,Female,NSHM Business School,1,In Progress
+KOHR058,Krishna Sharma,25,Male,Globsyn Business School,1,In Progress
+KOHR059,Arjun Verma,21,Female,IIM Kolkata,2,In Progress
+KOHR060,Arjun Nair,21,Female,NSHM Business School,2,Not Started
+KOHR061,Ishaan Kapoor,26,Male,IIM Kolkata,1,Not Started
+KOHR062,Reyansh Reddy,23,Female,IIM Kolkata,1,Not Started
+KOHR063,Krishna Mehta,24,Female,IIM Kolkata,1,Completed
+KOHR064,Aditya Reddy,26,Male,Xavier Business School,1,Completed
+KOHR065,Vihaan Reddy,24,Female,Xavier Business School,1,Not Started
+KOHR066,Aarav Mehta,21,Male,Xavier Business School,2,Completed
+KOHR067,Ayaan Verma,26,Female,Xavier Business School,1,Completed
+KOHR068,Ayaan Patel,22,Male,Globsyn Business School,1,Not Started
+KOHR069,Krishna Mehta,28,Female,NSHM Business School,2,Not Started
+KOHR070,Aarav Singh,27,Female,Globsyn Business School,2,In Progress
+KOHR071,Aditya Singh,28,Female,IIM Kolkata,1,Not Started
+KOHR072,Reyansh Singh,24,Male,Globsyn Business School,1,Completed
+KOHR073,Vivaan Patel,21,Male,IIM Kolkata,1,Completed
+KOHR074,Sai Bose,25,Male,Xavier Business School,2,Not Started
+KOHR075,Aditya Patel,27,Female,IIM Kolkata,2,In Progress
+KOHR076,Krishna Chatterjee,27,Male,IIM Kolkata,1,In Progress
+KOHR077,Aarav Chatterjee,23,Male,Xavier Business School,2,In Progress
+KOHR078,Vihaan Patel,21,Female,Globsyn Business School,2,In Progress
+KOHR079,Vivaan Bose,22,Female,Globsyn Business School,1,Not Started
+KOHR080,Vihaan Chatterjee,27,Female,NSHM Business School,2,Not Started
+KOHR081,Ayaan Nair,23,Female,IIM Kolkata,1,Not Started
+KOHR082,Reyansh Reddy,26,Female,IIM Kolkata,2,Not Started
+KOHR083,Ayaan Kapoor,26,Male,IIM Kolkata,2,Completed
+KOHR084,Ishaan Chatterjee,25,Female,IIM Kolkata,2,In Progress
+KOHR085,Vihaan Verma,25,Female,Xavier Business School,1,Not Started
+KOHR086,Arjun Sharma,21,Female,NSHM Business School,1,In Progress
+KOHR087,Arjun Reddy,27,Male,IIM Kolkata,2,In Progress
+KOHR088,Sai Patel,25,Male,Globsyn Business School,2,Completed
+KOHR089,Krishna Patel,21,Female,IIM Kolkata,1,Not Started
+KOHR090,Arjun Nair,21,Female,NSHM Business School,2,In Progress
+KOHR091,Krishna Chatterjee,22,Female,Xavier Business School,2,In Progress
+KOHR092,Ayaan Mehta,27,Female,Xavier Business School,2,In Progress
+KOHR093,Arjun Verma,21,Male,Globsyn Business School,1,In Progress
+KOHR094,Arjun Reddy,26,Female,IIM Kolkata,1,In Progress
+KOHR095,Aditya Nair,24,Male,IIM Kolkata,1,Completed
+KOHR096,Ishaan Verma,24,Male,NSHM Business School,1,Not Started
+KOHR097,Vihaan Chatterjee,22,Female,NSHM Business School,1,In Progress
+KOHR098,Krishna Reddy,27,Female,NSHM Business School,2,In Progress
+KOHR099,Aditya Sharma,28,Female,Xavier Business School,2,In Progress
+KOHR100,Ishaan Reddy,21,Female,IIM Kolkata,1,In Progress
+KOHR101,Aarav Verma,26,Female,Xavier Business School,1,Not Started
+KOHR102,Ayaan Kapoor,26,Male,IIM Kolkata,1,Not Started
+KOHR103,Reyansh Patel,26,Female,NSHM Business School,2,In Progress
+KOHR104,Vihaan Kapoor,21,Male,Globsyn Business School,2,Completed
+KOHR105,Reyansh Nair,21,Male,Globsyn Business School,2,In Progress
+KOHR106,Ishaan Reddy,26,Female,Xavier Business School,1,Not Started
+KOHR107,Vihaan Patel,25,Female,IIM Kolkata,2,In Progress
+KOHR108,Reyansh Sharma,27,Male,NSHM Business School,1,Completed
+KOHR109,Ayaan Singh,27,Male,IIM Kolkata,2,Not Started
+KOHR110,Aditya Verma,21,Female,Globsyn Business School,2,Not Started
+KOHR111,Ishaan Patel,21,Female,IIM Kolkata,1,In Progress
+KOHR112,Vivaan Chatterjee,28,Female,IIM Kolkata,2,In Progress
+KOHR113,Sai Chatterjee,24,Female,NSHM Business School,2,In Progress
+KOHR114,Aarav Nair,27,Female,NSHM Business School,1,Completed
+KOHR115,Aarav Sharma,21,Male,Xavier Business School,1,In Progress
+KOHR116,Sai Chatterjee,23,Male,Globsyn Business School,1,Not Started
+KOHR117,Ishaan Reddy,26,Male,NSHM Business School,2,Completed
+KOHR118,Ayaan Sharma,27,Male,Xavier Business School,2,Completed
+KOHR119,Arjun Reddy,23,Male,Globsyn Business School,2,In Progress
+KOHR120,Ayaan Kapoor,23,Female,Globsyn Business School,2,In Progress
+KOHR121,Sai Patel,26,Female,Globsyn Business School,1,Completed
+KOHR122,Krishna Nair,25,Male,Globsyn Business School,1,In Progress
+KOHR123,Vihaan Kapoor,26,Female,NSHM Business School,1,Completed
+KOHR124,Krishna Chatterjee,22,Female,IIM Kolkata,1,Completed
+KOHR125,Aditya Bose,23,Female,Globsyn Business School,2,In Progress
+KOHR126,Ishaan Verma,24,Female,IIM Kolkata,1,Completed
+KOHR127,Aarav Patel,24,Female,Xavier Business School,2,Completed
+KOHR128,Ayaan Chatterjee,21,Male,Globsyn Business School,2,In Progress
+KOHR129,Krishna Reddy,25,Female,IIM Kolkata,1,Completed
+KOHR130,Reyansh Patel,23,Male,IIM Kolkata,1,Not Started
+KOHR131,Krishna Kapoor,25,Male,NSHM Business School,2,Completed
+KOHR132,Krishna Nair,27,Female,Globsyn Business School,2,Not Started
+KOHR133,Aarav Nair,23,Male,IIM Kolkata,1,Completed
+KOHR134,Sai Kapoor,26,Male,Xavier Business School,2,Completed
+KOHR135,Vihaan Singh,28,Female,IIM Kolkata,1,Not Started
+KOHR136,Ishaan Chatterjee,22,Female,IIM Kolkata,1,Not Started
+KOHR137,Ishaan Nair,23,Female,Xavier Business School,1,Not Started
+KOHR138,Vihaan Kapoor,24,Female,Xavier Business School,1,Completed
+KOHR139,Ishaan Bose,28,Male,IIM Kolkata,1,Not Started
+KOHR140,Sai Patel,26,Female,IIM Kolkata,2,Completed
+KOHR141,Aarav Verma,22,Male,IIM Kolkata,1,Completed
+KOHR142,Ayaan Reddy,24,Male,Globsyn Business School,1,Completed
+KOHR143,Aditya Bose,28,Male,IIM Kolkata,1,In Progress
+KOHR144,Aditya Mehta,27,Female,Xavier Business School,1,In Progress
+KOHR145,Vihaan Verma,21,Female,NSHM Business School,2,Not Started
+KOHR146,Vihaan Kapoor,27,Male,IIM Kolkata,1,Completed
+KOHR147,Aarav Sharma,23,Male,Globsyn Business School,2,Not Started
+KOHR148,Arjun Kapoor,27,Male,NSHM Business School,2,In Progress
+KOHR149,Reyansh Nair,28,Female,NSHM Business School,1,In Progress
+KOHR150,Vihaan Mehta,28,Male,Xavier Business School,2,In Progress
+KOHR151,Vivaan Chatterjee,24,Male,IIM Kolkata,2,In Progress
+KOHR152,Krishna Patel,25,Female,Globsyn Business School,1,In Progress
+KOHR153,Aarav Verma,27,Female,NSHM Business School,2,Completed
+KOHR154,Vihaan Nair,28,Female,Globsyn Business School,1,Completed
+KOHR155,Reyansh Nair,24,Female,NSHM Business School,2,Not Started
+KOHR156,Ishaan Kapoor,23,Male,IIM Kolkata,2,Completed
+KOHR157,Aditya Nair,21,Male,Xavier Business School,1,Completed
+KOHR158,Sai Singh,27,Female,NSHM Business School,2,In Progress
+KOHR159,Krishna Singh,27,Male,Globsyn Business School,2,Not Started
+KOHR160,Arjun Nair,21,Male,NSHM Business School,1,Completed
+KOHR161,Ishaan Kapoor,21,Male,NSHM Business School,1,Not Started
+KOHR162,Arjun Reddy,21,Male,Xavier Business School,1,Completed
+KOHR163,Aditya Nair,23,Male,IIM Kolkata,2,In Progress
+KOHR164,Aditya Sharma,26,Female,NSHM Business School,1,Not Started
+KOHR165,Vivaan Reddy,22,Female,Globsyn Business School,1,Not Started
+KOHR166,Ayaan Chatterjee,28,Male,NSHM Business School,2,Completed
+KOHR167,Reyansh Sharma,22,Male,IIM Kolkata,2,Completed
+KOHR168,Vihaan Reddy,26,Female,IIM Kolkata,1,In Progress
+KOHR169,Aditya Sharma,26,Female,IIM Kolkata,1,In Progress
+KOHR170,Ishaan Mehta,26,Male,NSHM Business School,1,Not Started
+KOHR171,Aarav Nair,26,Male,IIM Kolkata,2,In Progress
+KOHR172,Ishaan Patel,28,Male,IIM Kolkata,1,Not Started
+KOHR173,Reyansh Bose,22,Male,Globsyn Business School,1,In Progress
+KOHR174,Arjun Bose,24,Male,Globsyn Business School,1,Completed
+KOHR175,Aarav Reddy,21,Male,Globsyn Business School,1,Completed
+KOHR176,Vihaan Chatterjee,23,Male,Xavier Business School,2,Completed
+KOHR177,Ishaan Sharma,24,Female,Xavier Business School,1,Not Started
+KOHR178,Ishaan Reddy,28,Male,Globsyn Business School,2,Not Started
+KOHR179,Vivaan Reddy,22,Male,NSHM Business School,1,In Progress
+KOHR180,Arjun Bose,28,Female,Xavier Business School,1,Completed
+KOHR181,Ayaan Singh,22,Male,Globsyn Business School,1,Not Started
+KOHR182,Vivaan Sharma,26,Male,Xavier Business School,1,In Progress
+KOHR183,Vihaan Patel,25,Female,Xavier Business School,1,Completed
+KOHR184,Sai Mehta,23,Male,NSHM Business School,1,Not Started
+KOHR185,Ishaan Chatterjee,23,Male,Xavier Business School,1,Not Started
+KOHR186,Aditya Bose,28,Male,IIM Kolkata,1,In Progress
+KOHR187,Sai Nair,22,Female,NSHM Business School,1,Not Started
+KOHR188,Vihaan Mehta,28,Female,NSHM Business School,1,In Progress
+KOHR189,Krishna Kapoor,27,Male,IIM Kolkata,2,Completed
+KOHR190,Vivaan Mehta,25,Female,Globsyn Business School,2,Completed
+KOHR191,Ishaan Chatterjee,21,Male,Globsyn Business School,1,In Progress
+KOHR192,Arjun Mehta,21,Female,NSHM Business School,2,Not Started
+KOHR193,Aarav Mehta,28,Male,Globsyn Business School,2,Completed
+KOHR194,Reyansh Patel,24,Male,Xavier Business School,2,Not Started
+KOHR195,Ishaan Nair,27,Male,NSHM Business School,1,Not Started
+KOHR196,Aditya Patel,24,Female,Xavier Business School,2,In Progress
+KOHR197,Aditya Mehta,27,Male,NSHM Business School,2,Not Started
+KOHR198,Ishaan Chatterjee,28,Male,Globsyn Business School,2,Not Started
+KOHR199,Ayaan Patel,25,Male,Globsyn Business School,1,Completed
+KOHR200,Arjun Verma,22,Male,IIM Kolkata,2,Completed

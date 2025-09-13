@@ -1,0 +1,201 @@
+﻿Student ID,Name,Age,Gender,College Name,Year of Study,Internship Status
+KOFI001,Reyansh Kapoor,23,Female,NSHM Business School,1,Completed
+KOFI002,Reyansh Nair,21,Male,IIM Kolkata,2,Not Started
+KOFI003,Vihaan Verma,27,Female,Xavier Business School,2,Not Started
+KOFI004,Aarav Nair,24,Female,IIM Kolkata,2,In Progress
+KOFI005,Aarav Singh,24,Female,IIM Kolkata,2,In Progress
+KOFI006,Arjun Patel,27,Male,Globsyn Business School,2,In Progress
+KOFI007,Krishna Nair,26,Female,IIM Kolkata,1,Completed
+KOFI008,Ishaan Mehta,24,Female,IIM Kolkata,1,Not Started
+KOFI009,Vivaan Singh,21,Female,Xavier Business School,1,In Progress
+KOFI010,Aarav Patel,23,Male,NSHM Business School,1,Not Started
+KOFI011,Reyansh Verma,24,Male,IIM Kolkata,1,In Progress
+KOFI012,Vivaan Singh,25,Female,Globsyn Business School,1,Completed
+KOFI013,Krishna Nair,28,Male,Xavier Business School,1,In Progress
+KOFI014,Vihaan Chatterjee,21,Male,Xavier Business School,2,Not Started
+KOFI015,Ayaan Mehta,27,Female,NSHM Business School,2,Not Started
+KOFI016,Vivaan Reddy,23,Male,Xavier Business School,2,In Progress
+KOFI017,Vihaan Chatterjee,25,Male,NSHM Business School,2,Not Started
+KOFI018,Krishna Reddy,21,Female,Globsyn Business School,1,In Progress
+KOFI019,Ayaan Singh,26,Male,Globsyn Business School,2,Completed
+KOFI020,Aditya Bose,26,Female,Xavier Business School,2,In Progress
+KOFI021,Arjun Singh,26,Female,NSHM Business School,2,In Progress
+KOFI022,Ishaan Patel,21,Male,NSHM Business School,1,Completed
+KOFI023,Ayaan Verma,27,Male,IIM Kolkata,2,Completed
+KOFI024,Arjun Reddy,26,Male,Xavier Business School,1,In Progress
+KOFI025,Sai Mehta,21,Male,Globsyn Business School,1,In Progress
+KOFI026,Sai Nair,22,Male,Xavier Business School,2,In Progress
+KOFI027,Ishaan Sharma,25,Male,Globsyn Business School,2,In Progress
+KOFI028,Vivaan Verma,24,Male,IIM Kolkata,1,In Progress
+KOFI029,Reyansh Verma,25,Female,NSHM Business School,1,Completed
+KOFI030,Ayaan Bose,26,Female,Xavier Business School,1,Completed
+KOFI031,Ishaan Nair,27,Male,NSHM Business School,1,In Progress
+KOFI032,Sai Bose,23,Male,IIM Kolkata,2,Completed
+KOFI033,Aarav Bose,21,Female,IIM Kolkata,1,Not Started
+KOFI034,Ayaan Mehta,21,Female,Xavier Business School,1,Not Started
+KOFI035,Krishna Bose,21,Male,NSHM Business School,1,Completed
+KOFI036,Sai Chatterjee,24,Male,IIM Kolkata,1,Completed
+KOFI037,Sai Bose,24,Male,IIM Kolkata,2,In Progress
+KOFI038,Aarav Sharma,28,Female,Xavier Business School,2,Not Started
+KOFI039,Ayaan Reddy,21,Male,Xavier Business School,2,In Progress
+KOFI040,Sai Verma,24,Male,NSHM Business School,1,In Progress
+KOFI041,Sai Verma,25,Female,IIM Kolkata,2,Not Started
+KOFI042,Arjun Reddy,21,Male,Globsyn Business School,2,Completed
+KOFI043,Sai Nair,23,Male,IIM Kolkata,1,In Progress
+KOFI044,Vihaan Patel,21,Female,Globsyn Business School,1,Not Started
+KOFI045,Sai Patel,25,Male,IIM Kolkata,2,Not Started
+KOFI046,Sai Bose,21,Female,Xavier Business School,2,In Progress
+KOFI047,Sai Singh,22,Female,IIM Kolkata,1,Not Started
+KOFI048,Krishna Mehta,25,Male,Globsyn Business School,2,In Progress
+KOFI049,Ayaan Verma,24,Female,Xavier Business School,2,In Progress
+KOFI050,Ayaan Kapoor,26,Male,NSHM Business School,1,In Progress
+KOFI051,Krishna Nair,28,Male,Globsyn Business School,1,In Progress
+KOFI052,Vivaan Chatterjee,27,Male,Xavier Business School,1,Completed
+KOFI053,Sai Verma,21,Male,NSHM Business School,2,In Progress
+KOFI054,Sai Chatterjee,25,Female,IIM Kolkata,1,Not Started
+KOFI055,Ishaan Kapoor,24,Female,IIM Kolkata,2,Not Started
+KOFI056,Sai Reddy,26,Male,IIM Kolkata,1,Not Started
+KOFI057,Ishaan Mehta,26,Female,NSHM Business School,1,Completed
+KOFI058,Ishaan Chatterjee,27,Female,NSHM Business School,2,In Progress
+KOFI059,Ishaan Verma,28,Male,IIM Kolkata,2,Completed
+KOFI060,Sai Mehta,22,Female,Xavier Business School,1,Not Started
+KOFI061,Sai Kapoor,22,Male,Xavier Business School,1,In Progress
+KOFI062,Reyansh Singh,21,Female,IIM Kolkata,2,Completed
+KOFI063,Sai Nair,27,Male,NSHM Business School,1,Completed
+KOFI064,Reyansh Nair,22,Female,IIM Kolkata,2,In Progress
+KOFI065,Aditya Nair,24,Male,Globsyn Business School,2,Completed
+KOFI066,Ishaan Nair,21,Male,IIM Kolkata,2,In Progress
+KOFI067,Vihaan Patel,27,Male,IIM Kolkata,2,In Progress
+KOFI068,Sai Reddy,22,Male,IIM Kolkata,1,Not Started
+KOFI069,Sai Verma,28,Female,Xavier Business School,1,Completed
+KOFI070,Aarav Kapoor,23,Female,Globsyn Business School,2,Completed
+KOFI071,Aarav Patel,26,Male,IIM Kolkata,2,Completed
+KOFI072,Ayaan Singh,26,Female,Xavier Business School,1,In Progress
+KOFI073,Vivaan Chatterjee,27,Female,NSHM Business School,1,Completed
+KOFI074,Sai Chatterjee,21,Male,Globsyn Business School,2,In Progress
+KOFI075,Aditya Patel,25,Female,Xavier Business School,1,Completed
+KOFI076,Ayaan Nair,25,Male,Xavier Business School,1,Completed
+KOFI077,Krishna Nair,26,Female,IIM Kolkata,2,Not Started
+KOFI078,Vivaan Reddy,25,Male,NSHM Business School,1,In Progress
+KOFI079,Reyansh Verma,26,Female,IIM Kolkata,2,Not Started
+KOFI080,Reyansh Chatterjee,28,Male,Globsyn Business School,2,Not Started
+KOFI081,Aditya Verma,24,Male,NSHM Business School,1,In Progress
+KOFI082,Vivaan Reddy,26,Female,Xavier Business School,1,Not Started
+KOFI083,Arjun Nair,28,Female,IIM Kolkata,2,Not Started
+KOFI084,Arjun Bose,21,Female,Globsyn Business School,2,Completed
+KOFI085,Krishna Singh,24,Female,NSHM Business School,1,Completed
+KOFI086,Vivaan Verma,28,Female,Globsyn Business School,1,In Progress
+KOFI087,Arjun Patel,23,Male,Xavier Business School,1,Not Started
+KOFI088,Aditya Chatterjee,23,Male,Xavier Business School,2,Not Started
+KOFI089,Arjun Mehta,24,Male,NSHM Business School,1,Completed
+KOFI090,Ishaan Nair,21,Male,NSHM Business School,2,Completed
+KOFI091,Vihaan Singh,22,Male,Xavier Business School,2,In Progress
+KOFI092,Reyansh Bose,28,Female,Xavier Business School,1,Completed
+KOFI093,Aditya Verma,24,Male,IIM Kolkata,1,Completed
+KOFI094,Aarav Kapoor,24,Female,Xavier Business School,1,Not Started
+KOFI095,Sai Singh,25,Male,IIM Kolkata,2,Not Started
+KOFI096,Ayaan Verma,22,Female,Xavier Business School,1,In Progress
+KOFI097,Vivaan Patel,21,Male,IIM Kolkata,1,In Progress
+KOFI098,Vihaan Nair,26,Male,NSHM Business School,2,Completed
+KOFI099,Krishna Patel,25,Female,Xavier Business School,2,In Progress
+KOFI100,Vihaan Mehta,21,Female,NSHM Business School,2,Not Started
+KOFI101,Reyansh Chatterjee,21,Female,NSHM Business School,2,Completed
+KOFI102,Aditya Reddy,24,Male,IIM Kolkata,1,Not Started
+KOFI103,Ishaan Kapoor,24,Male,NSHM Business School,2,In Progress
+KOFI104,Vivaan Bose,22,Male,Globsyn Business School,1,In Progress
+KOFI105,Aarav Sharma,25,Female,NSHM Business School,2,In Progress
+KOFI106,Ishaan Sharma,25,Female,NSHM Business School,2,In Progress
+KOFI107,Krishna Mehta,25,Male,NSHM Business School,1,Not Started
+KOFI108,Krishna Bose,27,Male,NSHM Business School,1,Completed
+KOFI109,Ishaan Singh,26,Female,Xavier Business School,2,In Progress
+KOFI110,Aarav Sharma,24,Female,NSHM Business School,1,Not Started
+KOFI111,Aditya Reddy,22,Female,NSHM Business School,2,Not Started
+KOFI112,Arjun Mehta,27,Male,Globsyn Business School,1,Completed
+KOFI113,Reyansh Nair,26,Male,Xavier Business School,2,Not Started
+KOFI114,Ayaan Sharma,24,Female,IIM Kolkata,1,In Progress
+KOFI115,Aarav Verma,23,Male,IIM Kolkata,2,In Progress
+KOFI116,Ayaan Verma,21,Male,Globsyn Business School,2,Completed
+KOFI117,Vivaan Singh,23,Male,IIM Kolkata,2,In Progress
+KOFI118,Reyansh Reddy,27,Male,Xavier Business School,1,Completed
+KOFI119,Vivaan Chatterjee,25,Male,NSHM Business School,1,Not Started
+KOFI120,Vivaan Patel,28,Female,NSHM Business School,2,In Progress
+KOFI121,Vihaan Verma,23,Female,NSHM Business School,1,Not Started
+KOFI122,Aditya Bose,27,Male,Xavier Business School,1,Not Started
+KOFI123,Aditya Kapoor,22,Male,IIM Kolkata,2,Not Started
+KOFI124,Arjun Reddy,25,Male,Xavier Business School,2,Not Started
+KOFI125,Sai Patel,28,Female,IIM Kolkata,2,In Progress
+KOFI126,Reyansh Kapoor,21,Male,IIM Kolkata,2,Not Started
+KOFI127,Krishna Singh,25,Female,IIM Kolkata,2,In Progress
+KOFI128,Reyansh Verma,24,Female,Xavier Business School,1,In Progress
+KOFI129,Krishna Patel,23,Male,IIM Kolkata,1,Completed
+KOFI130,Reyansh Patel,26,Male,IIM Kolkata,2,Completed
+KOFI131,Ishaan Reddy,22,Female,Xavier Business School,2,Not Started
+KOFI132,Aditya Mehta,28,Male,Globsyn Business School,1,Completed
+KOFI133,Reyansh Verma,24,Male,Xavier Business School,1,Not Started
+KOFI134,Arjun Patel,22,Male,NSHM Business School,2,Not Started
+KOFI135,Aarav Bose,28,Female,IIM Kolkata,1,Completed
+KOFI136,Vihaan Bose,26,Female,IIM Kolkata,2,Completed
+KOFI137,Reyansh Kapoor,26,Male,IIM Kolkata,1,In Progress
+KOFI138,Aarav Sharma,21,Male,NSHM Business School,1,Completed
+KOFI139,Sai Verma,27,Female,NSHM Business School,2,Completed
+KOFI140,Aarav Reddy,26,Female,Xavier Business School,2,Completed
+KOFI141,Sai Chatterjee,28,Female,NSHM Business School,2,Not Started
+KOFI142,Vivaan Sharma,22,Female,IIM Kolkata,2,Not Started
+KOFI143,Ayaan Sharma,25,Female,Xavier Business School,1,In Progress
+KOFI144,Arjun Reddy,28,Female,Xavier Business School,2,In Progress
+KOFI145,Vivaan Mehta,22,Male,Globsyn Business School,2,Not Started
+KOFI146,Aarav Kapoor,26,Male,Globsyn Business School,1,Not Started
+KOFI147,Krishna Singh,27,Female,IIM Kolkata,1,In Progress
+KOFI148,Ayaan Mehta,21,Female,IIM Kolkata,1,Not Started
+KOFI149,Vivaan Verma,23,Male,NSHM Business School,1,In Progress
+KOFI150,Arjun Bose,25,Female,NSHM Business School,2,In Progress
+KOFI151,Arjun Singh,26,Male,Xavier Business School,1,In Progress
+KOFI152,Aarav Mehta,25,Male,NSHM Business School,2,Completed
+KOFI153,Aarav Verma,24,Female,NSHM Business School,2,Completed
+KOFI154,Arjun Chatterjee,21,Female,NSHM Business School,1,In Progress
+KOFI155,Krishna Mehta,27,Female,Globsyn Business School,1,Completed
+KOFI156,Ayaan Reddy,26,Female,IIM Kolkata,2,Completed
+KOFI157,Vihaan Bose,26,Female,NSHM Business School,2,Completed
+KOFI158,Krishna Singh,25,Female,NSHM Business School,1,In Progress
+KOFI159,Ayaan Kapoor,23,Male,IIM Kolkata,1,Not Started
+KOFI160,Vivaan Bose,21,Female,Globsyn Business School,2,Not Started
+KOFI161,Ishaan Patel,28,Female,IIM Kolkata,2,Not Started
+KOFI162,Vivaan Patel,27,Male,Xavier Business School,1,In Progress
+KOFI163,Ayaan Reddy,25,Male,Xavier Business School,1,Not Started
+KOFI164,Krishna Bose,27,Female,NSHM Business School,1,Not Started
+KOFI165,Aditya Reddy,28,Male,Xavier Business School,1,In Progress
+KOFI166,Sai Singh,24,Female,Globsyn Business School,1,Completed
+KOFI167,Reyansh Singh,21,Female,Globsyn Business School,1,Completed
+KOFI168,Aditya Verma,23,Male,NSHM Business School,1,In Progress
+KOFI169,Vivaan Chatterjee,24,Female,IIM Kolkata,2,In Progress
+KOFI170,Aditya Chatterjee,26,Male,Xavier Business School,2,Completed
+KOFI171,Krishna Patel,25,Male,Globsyn Business School,1,In Progress
+KOFI172,Vihaan Patel,25,Male,Globsyn Business School,1,Not Started
+KOFI173,Aditya Bose,25,Female,Globsyn Business School,2,In Progress
+KOFI174,Vihaan Verma,26,Male,IIM Kolkata,2,Not Started
+KOFI175,Krishna Mehta,26,Male,Xavier Business School,1,Not Started
+KOFI176,Vihaan Verma,24,Male,Xavier Business School,2,Not Started
+KOFI177,Ishaan Bose,27,Female,NSHM Business School,1,Completed
+KOFI178,Reyansh Patel,25,Male,IIM Kolkata,1,Not Started
+KOFI179,Vihaan Mehta,22,Female,NSHM Business School,2,Not Started
+KOFI180,Sai Patel,23,Male,NSHM Business School,2,Completed
+KOFI181,Sai Singh,28,Female,Xavier Business School,2,Completed
+KOFI182,Reyansh Verma,27,Female,Xavier Business School,2,Not Started
+KOFI183,Ayaan Sharma,23,Female,Xavier Business School,2,Not Started
+KOFI184,Aarav Reddy,28,Female,Xavier Business School,2,In Progress
+KOFI185,Vivaan Kapoor,24,Male,IIM Kolkata,1,In Progress
+KOFI186,Vihaan Nair,24,Male,IIM Kolkata,1,Completed
+KOFI187,Vihaan Reddy,25,Female,Xavier Business School,1,In Progress
+KOFI188,Arjun Nair,25,Male,IIM Kolkata,1,Completed
+KOFI189,Arjun Bose,21,Female,Xavier Business School,1,In Progress
+KOFI190,Ishaan Reddy,27,Female,NSHM Business School,2,Not Started
+KOFI191,Reyansh Nair,21,Male,Globsyn Business School,1,Not Started
+KOFI192,Sai Patel,26,Female,Globsyn Business School,2,Completed
+KOFI193,Sai Reddy,25,Male,IIM Kolkata,1,In Progress
+KOFI194,Reyansh Chatterjee,27,Male,Xavier Business School,1,Completed
+KOFI195,Ishaan Mehta,26,Male,Xavier Business School,2,Completed
+KOFI196,Krishna Patel,28,Female,Globsyn Business School,1,Completed
+KOFI197,Ayaan Mehta,28,Female,NSHM Business School,2,In Progress
+KOFI198,Vihaan Patel,22,Male,NSHM Business School,1,In Progress
+KOFI199,Aditya Patel,22,Female,Globsyn Business School,2,Completed
+KOFI200,Ayaan Singh,26,Male,IIM Kolkata,2,Completed
